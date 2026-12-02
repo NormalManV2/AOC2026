@@ -10,7 +10,7 @@ import java.util.Map;
 public class Day1 {
 
     public void solve() throws IOException {
-        List<String> input = Files.readAllLines(Path.of("src/main/resources/input.txt"));
+        List<String> input = Files.readAllLines(Path.of("src/main/resources/input1.txt"));
         Map<Integer, Integer> frequencies = new HashMap<>();
 
         for (String line : input) {
@@ -31,7 +31,7 @@ public class Day1 {
                 .mapToLong(Map.Entry::getKey)
                 .reduce(1L, (a, b) -> a * b);
 
-        System.out.println("Result 1 Answer: " + result1);
-        System.out.println("Result 2 Answer: " + result2);
+        System.out.println("Day 1 input 1 Answer: " + result1);
+        System.out.println("Day 1 input 2 Answer: " + result2);
     }
 }
